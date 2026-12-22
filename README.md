@@ -1,4 +1,4 @@
 # odin-recipes
 
 This project will showcase a basic website about recipes using HTML/CSS. Stay tuned.
-To access the website, click [here](renifeisu.github.io/odin-recipes).
+To access the website, click [here](https://renifeisu.github.io/odin-recipes).
